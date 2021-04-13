@@ -25,6 +25,6 @@ TriviaQuest is quite simple in theory, but does it's job amazingly well. If you'
 
 ## Wiki Pages
 
-[Configuration](https://github.com/DaeM0nS/TriviaQuest/wiki/Configuration)
+[Configuration](https://github.com/DaeM0nS/TriviaQuest/wiki/Configuration)  
 [Documentation](https://github.com/DaeM0nS/TriviaQuest)
 
