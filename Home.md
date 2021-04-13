@@ -20,6 +20,7 @@ Status: Not Active / Suspended -> Updates limited to fixing bugs/issues
 ->`triviaquest.answertrivia.chat`: Gives access to chat parsing for answers  
 `triviaquest.posttrivia.base`: Gives access to `PostTrivia`  
 `triviaquest.toggletrivia.base`: Gives access to `ToggleTrivia`  
+`triviaquest.reload`: Gives access to `TriviaQuest reload`  
 
 ***
 
